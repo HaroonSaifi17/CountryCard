@@ -38,12 +38,14 @@
       <div>
         <p><strong>Border Countries:</strong></p>
         <div class="button-wrapper">
-          <button mat-stroked-button *ngFor="let border of country.borders" [routerLink]="border | lowercase">
+          <button mat-stroked-button *ngFor="let border of country.borders" [routerLink]="['/', border | lowercase]">
             {{ border }}
           </button>
         </div>
       </div>
     </div>
   </div>
+  } @else {
+    <p role="alert">Country not found. Return to the list to try again.</p>
   }
 </main>

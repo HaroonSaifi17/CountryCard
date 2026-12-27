@@ -3,14 +3,17 @@
   padding: 10px;
   border: 1px solid #ccc;
   border-radius: 5px;
-  background-color: #fff;
+  background-color: var(--card-background, #fff);
+  box-shadow: 0 4px 14px #10243d12;
+  width: min(250px, 80vw);
   cursor: pointer;
   max-width: 250px;
 }
 
 img {
   width: 100%;
-  object-fit: cover;
+  height: 150px;
+  object-fit: contain;
   border-radius: 5px;
 }
 

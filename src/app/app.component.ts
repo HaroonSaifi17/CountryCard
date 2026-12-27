@@ -5,6 +5,7 @@ import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'app-root',
+  host: { '[class.dark]': 'dark' },
   standalone: true,
   imports: [RouterOutlet, MatButtonModule, MatIconModule],
   templateUrl: './app.component.html',
@@ -12,4 +13,5 @@ import { MatIconModule } from '@angular/material/icon';
 })
 export class AppComponent {
   title = 'CountryCard';
+  dark = false;
 }

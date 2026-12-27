@@ -1,7 +1,7 @@
 <header>
   <div>
-    <h1>Where in the World ?</h1>
-    <button mat-button><mat-icon>dark_mode</mat-icon> Dark Mode</button>
+    <h1>Where in the World?</h1>
+    <button mat-button (click)="dark = !dark" [attr.aria-pressed]="dark">Dark mode</button>
   </div>
 </header>
 <router-outlet></router-outlet>

@@ -2,7 +2,7 @@ import { AsyncPipe, CommonModule } from '@angular/common';
 import { Component, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { Country } from '../../utils/country.interface';
-import { Observable } from 'rxjs';
+import { map } from 'rxjs';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 
@@ -15,5 +15,7 @@ import { MatIconModule } from '@angular/material/icon';
   styleUrl: './country-details.component.css'
 })
 export class CountryDetailsComponent {
-  readonly country$= inject(ActivatedRoute).data as Observable<Country>;
+  readonly country$ = inject(ActivatedRoute).data.pipe(
+    map((data) => data['country'] as Country | undefined),
+  );
 }

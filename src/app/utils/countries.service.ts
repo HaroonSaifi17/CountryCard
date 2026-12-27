@@ -24,7 +24,7 @@ export class CountriesService {
 
   private matchesSearch(country: Country, search: string): boolean {
     if (!search) return true;
-    const lowercasedSearch = search.toLowerCase();
+    const lowercasedSearch = search.trim().toLowerCase();
     return (
       country.name.toLowerCase().includes(lowercasedSearch)
     );
