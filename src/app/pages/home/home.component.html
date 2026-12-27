@@ -20,7 +20,9 @@
   <div class="card-wrapper">
     @if (countries$ | async; as countries) {
     @for (country of countries; track country.name) {
-    <app-card [routerLink]="country.name | lowercase" [country]="country"></app-card>
+    <app-card [routerLink]="country.alpha3Code | lowercase" [country]="country"></app-card>
+    } @empty {
+      <p role="status">No matches. Try a different name or region.</p>
     }
     }
   </div>

@@ -1,28 +1,20 @@
-# CountryCard
+# Country Card
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.2.
+![Angular](https://img.shields.io/badge/Angular-23446c?style=flat-square) ![Material](https://img.shields.io/badge/Material-08776e?style=flat-square) ![Bun](https://img.shields.io/badge/Bun-75409a?style=flat-square)
 
-## Why use SSR?
+Browse countries by region, narrow the list by name and open a card for population, capital and border details.
 
-We have a large dataset to load, so using SSR (Server-Side Rendering) helps improve the performance of the application by reducing the time to first meaningful paint and handling large amounts of data more efficiently.
+![Country Card preview](preview.png)
 
-## Why use Angular Material?
+## Quick start
 
-I wanted to gain hands-on experience with Angular Material, and this project provided an opportunity to implement it.
+```sh
+bun install --frozen-lockfile
+bun run start
+```
 
-## Why use `data.ts` instead of a JSON file?
+Open [localhost:4200](http://localhost:4200). Names and regions come from the [local dataset](src/app/utils/country.data.ts). Flag images need an internet connection.
 
-By using `data.ts`, I can ensure that data is validated and typed correctly at compile time, reducing the risk of runtime errors due to incorrect or malformed data.
+Run `bun run build` to generate the browser and server bundles.
 
-## Why is the UI not more polished?
-
-The primary focus of this project is performance and functionality, not UI/UX design. However, I still aimed to make the UI reasonably user-friendly.
-
-## Why not use a Backend?
-
-The project specifications did not require a backend, so I opted for a simple `data.ts` file to store and serve data, minimizing complexity.
-
-## Why not clean the Data?
-
-Given the sheer volume of data, manually cleaning it would have been time-consuming. For the sake of focusing on other key areas, I chose to work with the data as-is.
-
+The build prerenders the directory. Serve the SSR bundle with `bun run serve:ssr:CountryCard` for direct access to country detail URLs, including three-letter country codes.

@@ -13,7 +13,19 @@ header>div {
 }
 
 header>div>button {
-  color: black;
+  color: inherit;
 }
 
 
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f5f8fb;
+  color: #172c43;
+}
+:host.dark {
+  background: #101928;
+  color: #eef5ff;
+  --card-background: #1c2a40;
+}
+header { margin-bottom: 1.5rem; }
