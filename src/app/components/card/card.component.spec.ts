@@ -1,3 +1,4 @@
+import { COUNTRIES } from '../../utils/country.data';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { CardComponent } from './card.component';
@@ -14,6 +15,7 @@ describe('CardComponent', () => {
 
     fixture = TestBed.createComponent(CardComponent);
     component = fixture.componentInstance;
+    component.country = COUNTRIES[0];
     fixture.detectChanges();
   });
 
